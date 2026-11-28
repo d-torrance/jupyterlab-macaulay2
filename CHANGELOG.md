@@ -1,5 +1,33 @@
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.3.1
+
+([Full Changelog](https://github.com/d-torrance/jupyterlab-macaulay2/compare/v0.3.0...2b00fcc87dd8a2fb86fafcb59b05f57eda3860a1))
+
+### Bugs fixed
+
+- Use the releaser's heading format in the changelog [#1](https://github.com/d-torrance/jupyterlab-macaulay2/pull/1) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Maintenance and upkeep improvements
+
+- Update from extension-template v4.7.0 [#3](https://github.com/d-torrance/jupyterlab-macaulay2/pull/3) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+- Generate changelog entries from pull requests again [#2](https://github.com/d-torrance/jupyterlab-macaulay2/pull/2) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Other merged PRs
+
+- Update symbols for Macaulay2 1.26.11 [#4](https://github.com/d-torrance/jupyterlab-macaulay2/pull/4) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/d-torrance/jupyterlab-macaulay2/graphs/contributors?from=2026-08-28&to=2026-11-28&type=c))
+
+@claude ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Aclaude+updated%3A2026-08-28..2026-11-28&type=Issues)) | @d-torrance ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Ad-torrance+updated%3A2026-08-28..2026-11-28&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.3.0
 
 - Release date: 2026-08-27
@@ -12,8 +40,6 @@
 - Restore the source when highlighting fails
 - Let the plugin be deactivated
 - Build with TypeScript 6
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.2.4
 
