@@ -66,7 +66,7 @@
     "devDependencies": {
         "@eslint/js": "^9.0.0",
         "@jupyter/builder": "^1.2.0",
-        "@jupyter/eslint-plugin": "^0.0.5",
+        "@jupyter/eslint-plugin": "^1.4.0",
         "@jupyterlab/testutils": "^4.0.0",
         "@types/jest": "^29.2.0",
         "@types/json-schema": "^7.0.11",
