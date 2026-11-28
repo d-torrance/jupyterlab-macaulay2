@@ -4388,9 +4388,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"codemirror-lang-macaulay2@npm:^0.3.1":
-  version: 0.3.1
-  resolution: "codemirror-lang-macaulay2@npm:0.3.1"
+"codemirror-lang-macaulay2@npm:^0.3.2":
+  version: 0.3.2
+  resolution: "codemirror-lang-macaulay2@npm:0.3.2"
   dependencies:
     "@codemirror/language": ^6.0.0
     "@codemirror/legacy-modes": ^6.4.3
@@ -4399,7 +4399,7 @@ __metadata:
   peerDependenciesMeta:
     codemirror:
       optional: true
-  checksum: 7a4f50f6cec9bbd3c8bbdd2240a21e91531224dbddfd00155fa69fb860c776fd4b1ffd227ed8c4b8e2bf5ab103ab16dec433e7f392694c0b11c376f55e9a3b56
+  checksum: 0260ac4fb2622bcc4397892e09d95cef45e7012a59c20d4018b626135a1633fa4be29b9ac2aa5aa5442de66df390902a1dfe1468bd25754f9dd9daf1904d7594
   languageName: node
   linkType: hard
 
@@ -6851,7 +6851,7 @@ __metadata:
     "@types/json-schema": ^7.0.11
     "@types/react": ^18.0.26
     "@types/react-addons-linked-state-mixin": ^0.14.22
-    codemirror-lang-macaulay2: ^0.3.1
+    codemirror-lang-macaulay2: ^0.3.2
     eslint: ^9.0.0
     eslint-config-prettier: ^9.0.0
     eslint-plugin-prettier: ^5.0.0
