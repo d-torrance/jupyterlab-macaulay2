@@ -21,6 +21,16 @@ Alongside that, it fixes a few things about how the kernel's output is laid
 out: examples and nets are left-aligned, and documentation `Usage:` lines keep
 the label and the code on one line.
 
+It also makes pictures from Macaulay2's `VectorGraphics` package interactive:
+3D pictures can be rotated, `Draggable` nodes dragged, and animations play.
+This needs a trusted notebook: JupyterLab strips the SVG out of untrusted
+outputs, so they show nothing until the notebook is trusted.
+
+`vendor/VectorGraphics.js` is an unmodified copy of
+`M2/Macaulay2/packages/VectorGraphics/VectorGraphics.js` on the `stable`
+branch of [Macaulay2](https://github.com/Macaulay2/M2), by Paul Zinn-Justin.
+To refresh it, run `jlpm vendor:update`.
+
 ## Requirements
 
 - JupyterLab >= 4.3.5

@@ -210,3 +210,13 @@ describe('highlighting Macaulay2 in output', () => {
     expect(code.querySelectorAll('span')).toHaveLength(0);
   });
 });
+
+describe('VectorGraphics', () => {
+  // the pictures' inline handlers call these by name
+  it.each(['gfxMouseDown', 'gfxToggleRotation'])(
+    'defines %s for the inline handlers',
+    name => {
+      expect(typeof (window as any)[name]).toBe('function');
+    }
+  );
+});

@@ -6,3 +6,4 @@ node_modules
 jupyterlab_macaulay2
 eslint.config.mjs
 .venv
+vendor
