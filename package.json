@@ -20,6 +20,7 @@
         "lib/**/*.{d.ts,eot,gif,html,jpg,js,js.map,json,png,svg,woff2,ttf}",
         "style/**/*.{css,js,eot,gif,html,jpg,json,png,svg,woff2,ttf}",
         "src/**/*.{ts,tsx}",
+        "vendor/**/*.js",
         "!src/__tests__/**"
     ],
     "main": "lib/index.js",
@@ -53,6 +54,7 @@
         "stylelint:check": "stylelint --cache \"style/**/*.css\"",
         "test": "jest --coverage",
         "typecheck": "tsc --noEmit -p tsconfig.test.json",
+        "vendor:update": "curl -fsSL -o vendor/VectorGraphics.js https://raw.githubusercontent.com/Macaulay2/M2/stable/M2/Macaulay2/packages/VectorGraphics/VectorGraphics.js",
         "watch": "run-p watch:src watch:labextension",
         "watch:src": "tsc -w --sourceMap",
         "watch:labextension": "jupyter-builder watch ."
@@ -96,7 +98,8 @@
     },
     "sideEffects": [
         "style/*.css",
-        "style/index.js"
+        "style/index.js",
+        "vendor/*.js"
     ],
     "styleModule": "style/index.js",
     "publishConfig": {

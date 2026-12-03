@@ -6,6 +6,10 @@ import { IEditorLanguageRegistry } from '@jupyterlab/codemirror';
 import { LanguageSupport } from '@codemirror/language';
 import { macaulay2 as cmMacaulay2 } from 'codemirror-lang-macaulay2';
 
+// VectorGraphics pictures call gfxMouseDown and gfxToggleRotation from inline
+// handlers; this is Macaulay2's own script, which defines them on window.
+import '../vendor/VectorGraphics.js';
+
 // kept out of activate() so that deactivate() can stop it again
 let observer: MutationObserver | null = null;
 
