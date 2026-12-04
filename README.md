@@ -9,7 +9,9 @@ CodeMirror-based syntax highlighting for Macaulay2 in Jupyter code cells
 The extension registers Macaulay2 with JupyterLab's CodeMirror language
 registry, so code cells running the
 [Macaulay2 kernel](https://github.com/Macaulay2/Macaulay2-Jupyter-Kernel/) and
-files ending in `.m2` are highlighted as you type.
+files ending in `.m2` are highlighted as you type. Lines are indented
+automatically inside unclosed brackets, and, with JupyterLab's code folding
+turned on, brackets, block comments, and `///` strings can be folded.
 
 It also highlights Macaulay2 that JupyterLab itself renders plain: `macaulay2`
 and `m2` code fences in markdown cells, whatever their case, and the
