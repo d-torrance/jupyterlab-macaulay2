@@ -1473,21 +1473,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@codemirror/language@npm:^6.0.0, @codemirror/language@npm:^6.10.1, @codemirror/language@npm:^6.10.8, @codemirror/language@npm:^6.3.0, @codemirror/language@npm:^6.4.0, @codemirror/language@npm:^6.6.0, @codemirror/language@npm:^6.8.0":
-  version: 6.10.8
-  resolution: "@codemirror/language@npm:6.10.8"
+"@codemirror/language@npm:^6.0.0, @codemirror/language@npm:^6.10.1, @codemirror/language@npm:^6.3.0, @codemirror/language@npm:^6.4.0, @codemirror/language@npm:^6.6.0, @codemirror/language@npm:^6.8.0":
+  version: 6.13.1
+  resolution: "@codemirror/language@npm:6.13.1"
   dependencies:
     "@codemirror/state": ^6.0.0
+    "@codemirror/streamparser": ^6.0.0
     "@codemirror/view": ^6.23.0
-    "@lezer/common": ^1.1.0
+    "@lezer/common": ^1.5.0
     "@lezer/highlight": ^1.0.0
     "@lezer/lr": ^1.0.0
     style-mod: ^4.0.0
-  checksum: 679b69d69faa94f028f996a7005d0c6c2a2e4cd7a7a2614f615c23d7b642c31fc1837915248e864cb1ad59a2f032d1a7a8ef486b5f9904e5f6fbe6f7d2882c38
+  checksum: 79fc74fbbe3bacbe8a08499b38ad12e5d072122dd86049a8a7442206f670242c9efcbd05c5d928097c6e1be9b15b5a4e6f52c8f0676cf8c6306b961c18455e80
   languageName: node
   linkType: hard
 
-"@codemirror/legacy-modes@npm:^6.4.0, @codemirror/legacy-modes@npm:^6.4.3":
+"@codemirror/legacy-modes@npm:^6.4.0":
   version: 6.4.3
   resolution: "@codemirror/legacy-modes@npm:6.4.3"
   dependencies:
@@ -1524,6 +1525,13 @@ __metadata:
   dependencies:
     "@marijn/find-cluster-break": ^1.0.0
   checksum: 4473a79475070d73f2e72f2eaaee5b69d2833b5020faa9714609d95dd03f0e5ad02cad8031a541dcd748436842a300332a2925317b39ffa09e3b4831145d98bc
+  languageName: node
+  linkType: hard
+
+"@codemirror/streamparser@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@codemirror/streamparser@npm:6.0.0"
+  checksum: f5b9add53e8977b5a719296b9b73ffbf123b9e3c00173d6324d1804cc0e13b132f8c114d8ef68dfd0094cb9a7221737b04063445d4a9695eab479e513223c22b
   languageName: node
   linkType: hard
 
@@ -2723,10 +2731,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lezer/common@npm:^1.0.0, @lezer/common@npm:^1.0.2, @lezer/common@npm:^1.1.0, @lezer/common@npm:^1.2.0, @lezer/common@npm:^1.2.1":
-  version: 1.2.3
-  resolution: "@lezer/common@npm:1.2.3"
-  checksum: 9b5f52d949adae69d077f56c0b1c2295923108c3dfb241dd9f17654ff708f3eab81ff9fa7f0d0e4a668eabdcb9d961c73e75caca87c966ca1436e30e49130fcb
+"@lezer/common@npm:^1.0.0, @lezer/common@npm:^1.0.2, @lezer/common@npm:^1.1.0, @lezer/common@npm:^1.2.0, @lezer/common@npm:^1.2.1, @lezer/common@npm:^1.5.0":
+  version: 1.5.7
+  resolution: "@lezer/common@npm:1.5.7"
+  checksum: e53192ede426ea26006da5f9a9a288ffef9c7db8edfeb167f3ab32862f41f33b31d6d78c176aaa74ecd9a00ffcec27f8d11ef6dd6b0d7285df81b9ae8aa9cd15
   languageName: node
   linkType: hard
 
@@ -4388,18 +4396,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"codemirror-lang-macaulay2@npm:^0.3.2":
-  version: 0.3.2
-  resolution: "codemirror-lang-macaulay2@npm:0.3.2"
+"codemirror-lang-macaulay2@npm:^0.4.1":
+  version: 0.4.1
+  resolution: "codemirror-lang-macaulay2@npm:0.4.1"
   dependencies:
+    "@codemirror/autocomplete": ^6.0.0
     "@codemirror/language": ^6.0.0
-    "@codemirror/legacy-modes": ^6.4.3
+    "@lezer/common": ^1.0.0
+    lezer-macaulay2: ^0.3.1
   peerDependencies:
     codemirror: ^5.0.0
   peerDependenciesMeta:
     codemirror:
       optional: true
-  checksum: 0260ac4fb2622bcc4397892e09d95cef45e7012a59c20d4018b626135a1633fa4be29b9ac2aa5aa5442de66df390902a1dfe1468bd25754f9dd9daf1904d7594
+  checksum: 1da31bbc208326148056f9be0084668a5b3a68dd768229309327d0f5de7c63c002670e09df1c88b1d86c7a426b61227470b56e784b21768032b0bc916f353113
   languageName: node
   linkType: hard
 
@@ -6840,18 +6850,18 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "jupyterlab-macaulay2@workspace:."
   dependencies:
-    "@codemirror/language": ^6.10.8
     "@eslint/js": ^9.0.0
     "@jupyter/builder": ^1.2.0
     "@jupyter/eslint-plugin": ^1.4.0
     "@jupyterlab/application": ^4.3.5
     "@jupyterlab/codemirror": ^4.3.5
     "@jupyterlab/testutils": ^4.0.0
+    "@lezer/highlight": ^1.2.0
     "@types/jest": ^29.2.0
     "@types/json-schema": ^7.0.11
     "@types/react": ^18.0.26
     "@types/react-addons-linked-state-mixin": ^0.14.22
-    codemirror-lang-macaulay2: ^0.3.2
+    codemirror-lang-macaulay2: ^0.4.1
     eslint: ^9.0.0
     eslint-config-prettier: ^9.0.0
     eslint-plugin-prettier: ^5.0.0
@@ -6915,6 +6925,17 @@ __metadata:
     prelude-ls: ^1.2.1
     type-check: ~0.4.0
   checksum: 12c5021c859bd0f5248561bf139121f0358285ec545ebf48bb3d346820d5c61a4309535c7f387ed7d84361cf821e124ce346c6b7cef8ee09a67c1473b46d0fc4
+  languageName: node
+  linkType: hard
+
+"lezer-macaulay2@npm:^0.3.1":
+  version: 0.3.1
+  resolution: "lezer-macaulay2@npm:0.3.1"
+  dependencies:
+    "@lezer/common": ^1.0.0
+    "@lezer/highlight": ^1.0.0
+    "@lezer/lr": ^1.0.0
+  checksum: 40c337bc46122c066ae70d3b812967724ac3ce4b1be896065f087980a4cbba4a1ed41125cccaef15aa1174517a48faa43b56d7a1a42502dde16270f95e2be470
   languageName: node
   linkType: hard
 

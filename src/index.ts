@@ -3,7 +3,7 @@ import {
   JupyterFrontEndPlugin
 } from '@jupyterlab/application';
 import { IEditorLanguageRegistry } from '@jupyterlab/codemirror';
-import { LanguageSupport } from '@codemirror/language';
+import { styleTags, tags } from '@lezer/highlight';
 import { macaulay2 as cmMacaulay2 } from 'codemirror-lang-macaulay2';
 
 // VectorGraphics pictures call gfxMouseDown and gfxToggleRotation from inline
@@ -24,7 +24,13 @@ const plugin: JupyterFrontEndPlugin<void> = {
       // "m2" is how the fences in Macaulay2's own documentation are written
       alias: ['m2'],
       mime: 'text/x-macaulay2',
-      support: new LanguageSupport(cmMacaulay2()),
+      // JupyterLab's theme doesn't color typeName or constant, so tag builtin
+      // types and constants as tags and atoms, as the 0.3.x stream mode did
+      support: cmMacaulay2({
+        props: [
+          styleTags({ BuiltinType: tags.tagName, BuiltinConstant: tags.atom })
+        ]
+      }),
       extensions: ['m2']
     };
 
