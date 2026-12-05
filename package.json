@@ -1,6 +1,6 @@
 {
     "name": "jupyterlab-macaulay2",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "description": "CodeMirror-based syntax highlighting for Macaulay2 in Jupyter code cells",
     "keywords": [
         "jupyter",
