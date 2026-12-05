@@ -136,6 +136,23 @@ describe('highlighting Macaulay2 in output', () => {
     expect(classes.size).toBeGreaterThan(1);
   });
 
+  // registry.highlight() wraps only the tokens JupyterLab colors in spans
+  it.each([
+    ['QQ', 'f(QQ)'],
+    ['Algorithm', 'f(Algorithm)'],
+    ['QQ', 'TEST /// f(QQ) ///'],
+    ['Algorithm', 'TEST /// f(Algorithm) ///']
+  ])('styles the builtin %s in %s', async (word, source) => {
+    await activate();
+    const code = docExample(source);
+    await waitFor(highlighted(code));
+
+    const texts = Array.from(code.querySelectorAll('span')).map(
+      span => span.textContent
+    );
+    expect(texts).toContain(word);
+  });
+
   it('does not highlight a block it has already done', async () => {
     const registry = await activate();
 
