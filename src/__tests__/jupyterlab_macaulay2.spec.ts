@@ -3,6 +3,7 @@ import {
   EditorLanguageRegistry,
   IEditorLanguageRegistry
 } from '@jupyterlab/codemirror';
+import { ILatexTypesetter } from '@jupyterlab/rendermime';
 import plugin from '../index';
 
 /**
@@ -225,6 +226,42 @@ describe('highlighting Macaulay2 in output', () => {
     await new Promise(resolve => setTimeout(resolve, 50));
     expect(code.dataset.highlighted).toBeUndefined();
     expect(code.querySelectorAll('span')).toHaveLength(0);
+  });
+});
+
+describe('TeX macros', () => {
+  const activateWith = async (typesetter: ILatexTypesetter | null) => {
+    const activatePlugin = plugin.activate as (
+      app: JupyterFrontEnd,
+      registry: IEditorLanguageRegistry,
+      typesetter: ILatexTypesetter | null
+    ) => Promise<void>;
+    await activatePlugin(
+      {} as JupyterFrontEnd,
+      new EditorLanguageRegistry(),
+      typesetter
+    );
+  };
+
+  it('asks for the typesetter, but does not need one', async () => {
+    expect(plugin.optional).toContain(ILatexTypesetter);
+    await activateWith(null);
+  });
+
+  it('defines the macros Macaulay2 hardcodes, off the page', async () => {
+    const typeset = jest.fn().mockResolvedValue(undefined);
+    await activateWith({ typeset });
+
+    expect(typeset).toHaveBeenCalledTimes(1);
+    const element = typeset.mock.calls[0][0] as HTMLElement;
+    expect(element.isConnected).toBe(false);
+    const tex = element.textContent!;
+    expect(tex.startsWith('\\(')).toBe(true);
+    expect(tex.endsWith('\\)')).toBe(true);
+    expect(tex).toContain('\\newcommand{\\PP}{\\mathbb{P}}');
+    expect(tex).toContain('\\newcommand{\\OO}{\\mathcal{O}}');
+    expect(tex).toContain('\\newcommand{\\Hom}{\\operatorname{Hom}}');
+    expect(tex).toContain('\\newcommand{\\break}{\\\\}');
   });
 });
 
