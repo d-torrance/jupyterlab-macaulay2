@@ -23,6 +23,11 @@ Alongside that, it fixes a few things about how the kernel's output is laid
 out: examples and nets are left-aligned, and documentation `Usage:` lines keep
 the label and the code on one line.
 
+It also defines the TeX macros that Macaulay2 hardcodes for its HTML
+documentation, such as `\PP` for $\mathbb{P}$, `\OO` for $\mathcal{O}$, and
+`\Hom` for $\operatorname{Hom}$, so math in the documentation the kernel shows
+renders as it does on the web. They are defined for markdown cells too.
+
 It also makes pictures from Macaulay2's `VectorGraphics` package interactive:
 3D pictures can be rotated, `Draggable` nodes dragged, and animations play.
 This needs a trusted notebook: JupyterLab strips the SVG out of untrusted

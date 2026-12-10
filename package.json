@@ -62,6 +62,7 @@
     "dependencies": {
         "@jupyterlab/application": "^4.3.5",
         "@jupyterlab/codemirror": "^4.3.5",
+        "@jupyterlab/rendermime": "^4.3.5",
         "@lezer/highlight": "^1.2.0",
         "codemirror-lang-macaulay2": "^0.4.1"
     },

@@ -6855,6 +6855,7 @@ __metadata:
     "@jupyter/eslint-plugin": ^1.4.0
     "@jupyterlab/application": ^4.3.5
     "@jupyterlab/codemirror": ^4.3.5
+    "@jupyterlab/rendermime": ^4.3.5
     "@jupyterlab/testutils": ^4.0.0
     "@lezer/highlight": ^1.2.0
     "@types/jest": ^29.2.0

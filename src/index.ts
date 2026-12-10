@@ -3,12 +3,30 @@ import {
   JupyterFrontEndPlugin
 } from '@jupyterlab/application';
 import { IEditorLanguageRegistry } from '@jupyterlab/codemirror';
+import { ILatexTypesetter } from '@jupyterlab/rendermime';
 import { styleTags, tags } from '@lezer/highlight';
 import { macaulay2 as cmMacaulay2 } from 'codemirror-lang-macaulay2';
 
 // VectorGraphics pictures call gfxMouseDown and gfxToggleRotation from inline
 // handlers; this is Macaulay2's own script, which defines them on window.
 import '../vendor/VectorGraphics.js';
+
+// The TeX macros Macaulay2 hardcodes for KaTeX in its HTML documentation
+// (M2/Macaulay2/m2/html.m2), which the documentation the kernel shows uses.
+const macros: Record<string, string> = {
+  '\\break': '\\\\',
+  '\\ZZ': '\\mathbb{Z}',
+  '\\NN': '\\mathbb{N}',
+  '\\QQ': '\\mathbb{Q}',
+  '\\RR': '\\mathbb{R}',
+  '\\CC': '\\mathbb{C}',
+  '\\PP': '\\mathbb{P}',
+  '\\OO': '\\mathcal{O}',
+  '\\Hom': '\\operatorname{Hom}',
+  '\\End': '\\operatorname{End}',
+  '\\Ext': '\\operatorname{Ext}',
+  '\\Tor': '\\operatorname{Tor}'
+};
 
 // kept out of activate() so that deactivate() can stop it again
 let observer: MutationObserver | null = null;
@@ -18,7 +36,26 @@ const plugin: JupyterFrontEndPlugin<void> = {
   autoStart: true,
   description: 'CodeMirror-based syntax highlighting for Macaulay2 code',
   requires: [IEditorLanguageRegistry],
-  activate: async (app: JupyterFrontEnd, registry: IEditorLanguageRegistry) => {
+  optional: [ILatexTypesetter],
+  activate: async (
+    app: JupyterFrontEnd,
+    registry: IEditorLanguageRegistry,
+    typesetter: ILatexTypesetter | null
+  ) => {
+    // MathJax keeps whatever \newcommand defines for every later typeset, as
+    // it does when a notebook defines macros in a markdown cell, so define
+    // Macaulay2's once, in an element that is never shown.
+    if (typesetter) {
+      const definitions = document.createElement('div');
+      definitions.textContent =
+        '\\(' +
+        Object.entries(macros)
+          .map(([name, body]) => `\\newcommand{${name}}{${body}}`)
+          .join('') +
+        '\\)';
+      void typesetter.typeset(definitions);
+    }
+
     const language = {
       name: 'Macaulay2',
       // "m2" is how the fences in Macaulay2's own documentation are written
