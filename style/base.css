@@ -8,8 +8,8 @@
   pre tags, e.g., examples in docs, should be left-aligned.  Macaulay2 produces
   two kinds: documentation examples, which wrap a language-macaulay2 code
   block, and nets -- matrices, polynomials, anything multi-line -- which carry
-  a class of their own, "token net" from Macaulay2 and "hljs-string" once the
-  Jupyter kernel has rewritten it.
+  a class of their own, "token net" from Macaulay2, or "hljs-string" from
+  Jupyter kernels before 0.9.0, which rewrote it.
 */
 .jp-RenderedHTMLCommon pre:has(> code.language-macaulay2),
 .jp-RenderedHTMLCommon pre.token.net,
@@ -25,11 +25,11 @@
 
   There are two vocabularies to cover.  Macaulay2 itself emits prism.js class
   names -- "token class-name", "token function" and friends, see hypertext in
-  Core/hypertext.m2.  The Jupyter kernel currently rewrites them all to
+  Core/hypertext.m2.  Jupyter kernels before 0.9.0 rewrote them all to
   highlight.js names (replaceHypertext in JupyterKernel.m2), from when the
   kernel shipped highlight.js to do the highlighting.  Support both: the
-  hljs-* rules for the kernels in the wild, the token ones for output that
-  reaches us unrewritten.
+  token rules for current kernels, the hljs-* ones for older kernels still in
+  use.
 
   Every rule names the element Macaulay2 uses -- SAMP for values, DIV for the
   timing line -- because neither set of class names belongs to us.  Both
