@@ -1,5 +1,36 @@
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.6.0
+
+([Full Changelog](https://github.com/d-torrance/jupyterlab-macaulay2/compare/v0.5.0...a7d1ac15ef1a92084b597b3dbb8e53af50c3bad5))
+
+### Enhancements made
+
+- Define the TeX macros Macaulay2 hardcodes [#7](https://github.com/d-torrance/jupyterlab-macaulay2/pull/7) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Bugs fixed
+
+- Left-align BibTeX citations [#10](https://github.com/d-torrance/jupyterlab-macaulay2/pull/10) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Maintenance and upkeep improvements
+
+- Note that only older kernels rewrite to highlight.js names [#8](https://github.com/d-torrance/jupyterlab-macaulay2/pull/8) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Documentation improvements
+
+- Describe more than syntax highlighting [#9](https://github.com/d-torrance/jupyterlab-macaulay2/pull/9) ([@d-torrance](https://github.com/d-torrance), [@claude](https://github.com/claude))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/d-torrance/jupyterlab-macaulay2/graphs/contributors?from=2026-12-05&to=2026-12-12&type=c))
+
+@claude ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Aclaude+updated%3A2026-12-05..2026-12-12&type=Issues)) | @d-torrance ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Ad-torrance+updated%3A2026-12-05..2026-12-12&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.5.0
 
 ([Full Changelog](https://github.com/d-torrance/jupyterlab-macaulay2/compare/v0.4.0...cc210926fc87b12f165dc7dad410b3a7b19fa4c3))
@@ -16,8 +47,6 @@ See [our definition of contributors](https://github-activity.readthedocs.io/en/l
 ([GitHub contributors page for this release](https://github.com/d-torrance/jupyterlab-macaulay2/graphs/contributors?from=2026-12-03&to=2026-12-05&type=c))
 
 @claude ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Aclaude+updated%3A2026-12-03..2026-12-05&type=Issues)) | @d-torrance ([activity](https://github.com/search?q=repo%3Ad-torrance%2Fjupyterlab-macaulay2+involves%3Ad-torrance+updated%3A2026-12-03..2026-12-05&type=Issues))
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.4.0
 
