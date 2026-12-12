@@ -9,8 +9,8 @@ has_binder: false
 has_settings: false
 kind: frontend
 labextension_name: jupyterlab-macaulay2
-project_short_description: CodeMirror-based syntax highlighting for Macaulay2 in Jupyter
-    code cells
+project_short_description: Syntax highlighting, documentation formatting, and interactive
+    VectorGraphics for Macaulay2 in JupyterLab
 python_name: jupyterlab_macaulay2
 repository: https://github.com/d-torrance/jupyterlab-macaulay2
 test: true

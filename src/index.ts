@@ -34,7 +34,8 @@ let observer: MutationObserver | null = null;
 const plugin: JupyterFrontEndPlugin<void> = {
   id: 'jupyterlab-macaulay2:plugin',
   autoStart: true,
-  description: 'CodeMirror-based syntax highlighting for Macaulay2 code',
+  description:
+    'Syntax highlighting, documentation formatting, and interactive VectorGraphics for Macaulay2 in JupyterLab',
   requires: [IEditorLanguageRegistry],
   optional: [ILatexTypesetter],
   activate: async (
