@@ -4,7 +4,7 @@
 [![npm version](https://badge.fury.io/js/jupyterlab-macaulay2.svg)](https://www.npmjs.com/package/jupyterlab-macaulay2)
 [![Github Actions Status](https://github.com/d-torrance/jupyterlab-macaulay2/workflows/build/badge.svg)](https://github.com/d-torrance/jupyterlab-macaulay2/actions/workflows/build.yml)
 
-CodeMirror-based syntax highlighting for Macaulay2 in Jupyter code cells
+Syntax highlighting, documentation formatting, and interactive VectorGraphics for Macaulay2 in JupyterLab
 
 The extension registers Macaulay2 with JupyterLab's CodeMirror language
 registry, so code cells running the
