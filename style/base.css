@@ -6,12 +6,14 @@
 
 /*
   pre tags, e.g., examples in docs, should be left-aligned.  Macaulay2 produces
-  two kinds: documentation examples, which wrap a language-macaulay2 code
-  block, and nets -- matrices, polynomials, anything multi-line -- which carry
-  a class of their own, "token net" from Macaulay2, or "hljs-string" from
-  Jupyter kernels before 0.9.0, which rewrote it.
+  three kinds: documentation examples, which wrap a language-macaulay2 code
+  block; package citations, which wrap a language-bib one; and nets --
+  matrices, polynomials, anything multi-line -- which carry a class of their
+  own, "token net" from Macaulay2, or "hljs-string" from Jupyter kernels
+  before 0.9.0, which rewrote it.
 */
 .jp-RenderedHTMLCommon pre:has(> code.language-macaulay2),
+.jp-RenderedHTMLCommon pre:has(> code.language-bib),
 .jp-RenderedHTMLCommon pre.token.net,
 .jp-RenderedHTMLCommon pre.hljs-string {
   text-align: left !important;
